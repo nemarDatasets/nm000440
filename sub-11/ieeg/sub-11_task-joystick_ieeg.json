@@ -1,0 +1,35 @@
+{
+  "TaskName": "joystick",
+  "TaskDescription": "Visually cued finger-joystick reaching task with the right hand: rapid out-and-back movements towards one of three targets after a GO cue; 50 trials (Description.txt; Torrecillos et al. 2018).",
+  "Instructions": "Respond as fast as possible after the GO cue by moving the cursor toward the green target in a ballistic and straight movement (Description.txt).",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": {
+    "Resampling": {
+      "Description": "recorded at 2048 Hz, downsampled to 1000 Hz by the authors in FieldTrip (Torrecillos et al. 2018); the FieldTrip cfg stored with the data lists no filter"
+    }
+  },
+  "HardwareFilters": {
+    "LowPass": {
+      "CutoffHz": 550,
+      "Description": "TMSi Porti amplifier low-pass (Torrecillos et al. 2018)"
+    }
+  },
+  "iEEGReference": "common reference ('recorded with common reference rejection'; Cambium record and Description.txt); 'common average referenced' in Torrecillos et al. 2018; ground on the wrist/forearm",
+  "iEEGGround": "wrist / left forearm (Cambium record; Torrecillos et al. 2018)",
+  "Manufacturer": "TMS International",
+  "ManufacturersModelName": "Porti (32 channels)",
+  "iEEGPlacementScheme": "bilateral STN DBS leads (Medtronic 3389), externalised 3-6 days after surgery",
+  "ElectrodeManufacturer": "Medtronic",
+  "ElectrodeManufacturersModelName": "3389",
+  "RecordingType": "continuous",
+  "RecordingDuration": 193.442,
+  "DBSChannelCount": 8,
+  "EEGChannelCount": 7,
+  "EMGChannelCount": 3,
+  "TriggerChannelCount": 2,
+  "MiscChannelCount": 2,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "ElectricalStimulation": false
+}

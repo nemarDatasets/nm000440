@@ -1,0 +1,50 @@
+{
+  "Name": "Simultaneous STN LFPs and EEG from Parkinson's disease patients during a finger joystick task (Torrecillos et al. 2018; derivative, 1000 Hz)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-NC-SA-4.0",
+  "Authors": [
+    "Flavie Torrecillos",
+    "Peter Brown",
+    "Huiling Tan"
+  ],
+  "Acknowledgements": "Data collected and shared by the MRC Brain Network Dynamics Unit, University of Oxford (Tan Group).",
+  "HowToAcknowledge": "Cite the dataset (Torrecillos F, Brown P, Tan H. University of Oxford, 2019, doi:10.5287/bodleian:rbR9ARpjB) and Torrecillos F, et al. (2018) Modulation of Beta Bursts in the Subthalamic Nucleus Predicts Motor Performance. J Neurosci 38(41):8905-8917, doi:10.1523/JNEUROSCI.1314-18.2018.",
+  "Funding": [
+    "Medical Research Council (MR/P012272/1, MC_UU_12024/1)",
+    "Rosetrees Trust",
+    "National Institute for Health Research Oxford Biomedical Research Centre"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5287/bodleian:rbR9ARpjB",
+    "https://doi.org/10.1523/JNEUROSCI.1314-18.2018",
+    "https://data.mrc.ox.ac.uk/data-set/simultaneous-stn-lfps-and-eegs-human-patients-during-finger-joystick-movement-task"
+  ],
+  "Keywords": [
+    "subthalamic nucleus",
+    "local field potential",
+    "EEG",
+    "beta bursts",
+    "joystick",
+    "reaching",
+    "Parkinson's disease",
+    "deep brain stimulation"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5287/bodleian:rbR9ARpjB",
+      "URL": "https://data.mrc.ox.ac.uk/data-set/simultaneous-stn-lfps-and-eegs-human-patients-during-finger-joystick-movement-task",
+      "Version": "2019 release (STN_LFP_and_EEG_Joystick.zip, sha256 89ee1e63...)"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Authors' processing",
+      "Description": "TMSi Porti recordings at 2048 Hz exported via Spike2 and downsampled to 1000 Hz in FieldTrip (Torrecillos et al. 2018); one continuous FieldTrip structure per patient, no filtering listed in the stored cfg."
+    },
+    {
+      "Name": "b3w12_convert_joystick.py",
+      "Description": "Repackaging to BrainVision float32 with values unchanged; GO-cue and recording-start events from the release trigger channels; code in code/."
+    }
+  ]
+}

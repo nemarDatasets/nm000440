@@ -1,0 +1,12 @@
+{
+  "trial_type": {
+    "Description": "Event type",
+    "Levels": {
+      "go_cue": "rising edge of the release 'Cue' channel (GO signal, target appearance)",
+      "recording_start": "sample where the release 'Mark' channel is 1 (start of the recording)"
+    }
+  },
+  "sample": {
+    "Description": "0-based sample index at 1000 Hz"
+  }
+}

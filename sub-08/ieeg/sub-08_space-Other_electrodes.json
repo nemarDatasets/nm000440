@@ -1,0 +1,15 @@
+{
+  "SpatialReference": "none: no electrode coordinates are included in the source release (x, y, z = n/a)",
+  "hemisphere": {
+    "Description": "Hemisphere of the lead (from the release channel label L/R)"
+  },
+  "region_stated": {
+    "Description": "Target nucleus stated by the source; no coordinates or post-operative localisation are released"
+  },
+  "manufacturer": {
+    "Description": "Lead manufacturer (Torrecillos et al. 2018: all patients Medtronic 3389)"
+  },
+  "model": {
+    "Description": "Lead model"
+  }
+}

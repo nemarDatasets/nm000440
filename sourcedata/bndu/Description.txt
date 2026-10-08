@@ -1,0 +1,31 @@
+Related publication:
+
+Torrecillos F. et al, (2018), Modulation of beta bursts in the subthalamic nucleus predicts motor performance, J Neurosci, 38, 8905 - 8917
+
+Behavioral task: 
+Recordings from twelve patients (5 female) with Parkinson Disease performing a visually cued joystick reaching task with their right hand. 
+Subjects were instructed to make rapid 'out and back' movements to move the cursor controlled by the joystick from the centre of the monitor to a target position. 
+Each trial started with the cursor in the centre of the monitor. Then a green target appeared at a position randomly selected from three positions equally spaced 
+around an invisible arc with a radius of 7.5cm (6.1 visual degrees) and central angle of 90o, which acted as the GO cue. The green target remained at its new position 
+for 1 s before it disappeared. Subjects were instructed to respond as fast as possible after the GO cue by moving the cursor toward the green target in a ballistic and straight movement. 
+No visual feedback of the cursor position was provided during the movement (but only at the beginning and end of the movement). Subjects performed 50 trials. 
+
+Data description:
+
+The data are in Matlab format. Each file contains one data structure with fields listed as follows:
+Data_cont.label{1} : an cell array containing the labels of all channels recorded for each subject
+Data_cont.time {1}: a cell array containing the time stamp of each recorded data point starting from zero
+Data_cont.fsample{1}: sampling frequency (it is 1000 Hz)
+Data_cont.trial{1}: continuous recording of all signals, it is a matrix with the size = Number of Channels * Number of Time Points
+
+7 EEG channels and 8 monopolar LFP channels were recorded in common reference rejection mode.  
+The total number of recordings channels varied between subjects (19 to 23 channels), since EMGs were not recorded in all of the patient.
+See data data_cont.label:
+o	7 EEG electrodes; Fz-FCz-Cz-Pz-Oz-C3-C4
+o	8 LFP contacts; 4 contacts left STN (L0/L1 to L3/L4) and 4 contacts right STN (R0/R1 to R3/R4)
+o	JoyY, JoyX and Pos are the Y and X coordinates of the joystick position in the horizontal and vertical axes, and the toal displacement from the center respectively. 
+o	Trg : light diode acting as trigger; the rise of the signal indicat the start of each trial. 
+o	Cue: GO signal corresponding to the start of the trigger  
+o	Mark: start of the recording
+o	EMG recordings : FDI, Flexor, Extensor (not in all subjects)
+
