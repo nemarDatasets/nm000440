@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Simultaneous STN LFPs and EEG from Parkinson's disease patients during a finger joystick task (Torrecillos et al. 2018; derivative, 1000 Hz)",
+  "description": "Simultaneous local field potentials from the subthalamic nucleus and scalp EEG recorded from 12 Parkinson's disease patients a few days after DBS surgery, while the leads were externalised. Patients performed a visually cued finger-joystick reaching task with the right hand (50 trials each). This derivative repackages the original 2048 Hz recordings, released at 1000 Hz, into BIDS with BrainVision format and unchanged values.",
+  "methods_description": "Recordings used a TMSi Porti amplifier at 2048 Hz (low-pass 550 Hz, common reference) with 8 monopolar STN contacts per patient (Medtronic 3389), 7 scalp EEG channels, EMG, and joystick position. Data were exported via Spike2 and downsampled to 1000 Hz in FieldTrip. GO-cue and recording-start events were derived from the trigger channels.",
+  "license": "CC-BY-NC-SA-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Flavie Torrecillos": {},
     "Peter Brown": {
@@ -10,6 +15,37 @@
       "orcid": "0000-0001-8038-3029"
     }
   },
+  "keywords": [
+    {
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+    },
+    {
+      "term": "Subthalamic Nucleus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+    },
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "local field potentials"
+    },
+    {
+      "term": "beta bursts"
+    },
+    {
+      "term": "joystick reaching task"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5287/bodleian:rbR9ARpjB",
@@ -48,14 +84,11 @@
       "award_number": "MC_UU_12024/1"
     }
   ],
-  "title": "Simultaneous STN LFPs and EEG from Parkinson's disease patients during a finger joystick task (Torrecillos et al. 2018; derivative, 1000 Hz)",
-  "license": "CC-BY-NC-SA-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "468 MB (37 files)"
   ],
@@ -70,38 +103,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "Simultaneous local field potentials from the subthalamic nucleus (STN) and scalp EEG recorded in 12 patients with Parkinson's disease a few days after deep brain stimulation surgery, while the leads were externalised. Patients performed a visually cued finger-joystick reaching task with the right hand (50 trials each). This derivative repackages the authors' 1000 Hz FieldTrip release into BIDS with BrainVision files, channel metadata, and GO-cue events.",
-  "methods_description": "Recordings were acquired at 2048 Hz with a TMSi Porti amplifier (low-pass 550 Hz, common reference) from 8 monopolar STN contacts (Medtronic 3389), 7 scalp EEG channels, EMG, and joystick and trigger channels. The authors downsampled the data to 1000 Hz in FieldTrip. The values were repackaged unchanged to BrainVision float32, with events derived from the trigger channels.",
-  "keywords": [
-    {
-      "term": "Parkinson Disease",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
-    },
-    {
-      "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
-    },
-    {
-      "term": "Deep Brain Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "local field potentials"
-    },
-    {
-      "term": "beta bursts"
-    },
-    {
-      "term": "joystick reaching task"
-    }
-  ],
-  "source_hash": "05ea2171ed204abae567008f529ded690a624346d30f8dd083805d50bb64ba49"
+  "source_hash": "f5bfea3df077a2f4d3fb96479a9b3ee4b80c8538f7e0fd0087c74fae06e54d4e"
 }
