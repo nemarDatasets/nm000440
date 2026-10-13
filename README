@@ -50,3 +50,9 @@ byte-identical to the release (checked). SHA-256 of the original and the edited 
 ## Privacy
 No names, hospital identifiers or recording dates are in the release. The processing metadata carry the author's user name
 and lab file paths, which are not patient identifiers, and processing dates, whose day was set to 01.
+
+## Ethics
+
+Twelve patients (5 females) with PD gave their written informed consent to participate in the experiment, which was approved by the local ethics committees.
+
+Source (verbatim, Subjects): Torrecillos F et al. (2018), Modulation of beta bursts in the subthalamic nucleus predicts motor performance, J Neurosci 38:8905-8917, doi:10.1523/JNEUROSCI.1314-18.2018 (the paper first presenting the analysis of this dataset, per the source Description.txt).
