@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
-  "title": "Simultaneous STN LFPs and EEG from Parkinson's disease patients during a finger joystick task (Torrecillos et al. 2018; derivative, 1000 Hz)",
-  "description": "Simultaneous local field potentials from the subthalamic nucleus and scalp EEG recorded from 12 Parkinson's disease patients a few days after DBS surgery, while the leads were externalised. Patients performed a visually cued finger-joystick reaching task with the right hand (50 trials each). This derivative repackages the original 2048 Hz recordings, released at 1000 Hz, into BIDS with BrainVision format and unchanged values.",
-  "methods_description": "Recordings used a TMSi Porti amplifier at 2048 Hz (low-pass 550 Hz, common reference) with 8 monopolar STN contacts per patient (Medtronic 3389), 7 scalp EEG channels, EMG, and joystick position. Data were exported via Spike2 and downsampled to 1000 Hz in FieldTrip. GO-cue and recording-start events were derived from the trigger channels.",
+  "pipeline_stage": "enriched",
+  "title": "Torrecillos-2018-modulation-10.1523/jneurosci.1314-18.2018",
+  "description": "A derivative BIDS repackaging of simultaneous subthalamic nucleus local field potentials and scalp EEG recorded from 12 patients with Parkinson's disease a few days after DBS surgery, while the leads were externalised. Patients performed a visually cued finger-joystick reaching task with the right hand, 50 trials each. The data were originally released as FieldTrip structures at 1000 Hz and analysed in a study of beta bursts and motor performance.",
+  "methods_description": "Recordings were made with a TMSi Porti amplifier at 2048 Hz (low-pass 550 Hz, common reference) and downsampled to 1000 Hz in FieldTrip. Eight monopolar STN contacts per patient (Medtronic 3389), EEG at Fz, FCz, Cz, Pz, Oz, C3 and C4, EMG, joystick position and trigger channels were recorded. GO-cue events were derived from the trigger channel. Values were repackaged unchanged to BrainVision float32.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,14 +17,14 @@
   },
   "keywords": [
     {
-      "term": "Parkinson Disease",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
-    },
-    {
       "term": "Subthalamic Nucleus",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+    },
+    {
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
       "term": "Deep Brain Stimulation",
@@ -37,7 +37,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "local field potentials"
+      "term": "local field potential"
     },
     {
       "term": "beta bursts"
@@ -55,7 +55,7 @@
     {
       "identifier": "10.1523/JNEUROSCI.1314-18.2018",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000440",
@@ -103,5 +103,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "f5bfea3df077a2f4d3fb96479a9b3ee4b80c8538f7e0fd0087c74fae06e54d4e"
+  "source_hash": "019fbe4c26ed44aa096ecf97818c4bb4591a2ced3932742bc3d6809fe18f84a6"
 }
