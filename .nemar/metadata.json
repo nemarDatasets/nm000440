@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
-  "title": "Torrecillos-2018-modulation-10.1523/jneurosci.1314-18.2018",
-  "description": "A derivative BIDS repackaging of simultaneous subthalamic nucleus local field potentials and scalp EEG recorded from 12 patients with Parkinson's disease a few days after DBS surgery, while the leads were externalised. Patients performed a visually cued finger-joystick reaching task with the right hand, 50 trials each. The data were originally released as FieldTrip structures at 1000 Hz and analysed in a study of beta bursts and motor performance.",
-  "methods_description": "Recordings were made with a TMSi Porti amplifier at 2048 Hz (low-pass 550 Hz, common reference) and downsampled to 1000 Hz in FieldTrip. Eight monopolar STN contacts per patient (Medtronic 3389), EEG at Fz, FCz, Cz, Pz, Oz, C3 and C4, EMG, joystick position and trigger channels were recorded. GO-cue events were derived from the trigger channel. Values were repackaged unchanged to BrainVision float32.",
+  "pipeline_stage": "validated",
+  "title": "Simultaneous STN LFPs and EEG during a finger joystick task (Torrecillos-2018-modulation-10.1523/jneurosci.1314-18.2018)",
+  "description": "Simultaneous local field potentials from the subthalamic nucleus and scalp EEG recorded from 12 patients with Parkinson's disease a few days after DBS surgery, while the leads were externalised. Patients performed a visually cued finger-joystick reaching task with the right hand (50 trials each). This derivative repackages the authors' 1000 Hz release in BIDS/BrainVision format with values unchanged, adding events and channel metadata.",
+  "methods_description": "Recordings were made with a TMSi Porti amplifier at 2048 Hz (low-pass 550 Hz, common reference) and released downsampled to 1000 Hz as FieldTrip structures. Eight monopolar STN contacts, seven scalp EEG channels, EMG, joystick position and trigger channels were recorded. Patients made fast out-and-back movements toward one of three targets after a GO cue.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,9 +17,16 @@
   },
   "keywords": [
     {
-      "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+      "term": "subthalamic nucleus"
+    },
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "beta bursts"
     },
     {
       "term": "Parkinson Disease",
@@ -30,17 +37,6 @@
       "term": "Deep Brain Stimulation",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "local field potential"
-    },
-    {
-      "term": "beta bursts"
     },
     {
       "term": "joystick reaching task"
@@ -55,7 +51,7 @@
     {
       "identifier": "10.1523/JNEUROSCI.1314-18.2018",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000440",
@@ -103,5 +99,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "019fbe4c26ed44aa096ecf97818c4bb4591a2ced3932742bc3d6809fe18f84a6"
+  "source_hash": "44edc50907bdd42f68f56fed4ccca29b8be9a0287005de35d1534be12b681aa2"
 }
