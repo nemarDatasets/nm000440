@@ -56,3 +56,7 @@ and lab file paths, which are not patient identifiers, and processing dates, who
 Twelve patients (5 females) with PD gave their written informed consent to participate in the experiment, which was approved by the local ethics committees.
 
 Source (verbatim, Subjects): Torrecillos F et al. (2018), Modulation of beta bursts in the subthalamic nucleus predicts motor performance, J Neurosci 38:8905-8917, doi:10.1523/JNEUROSCI.1314-18.2018 (the paper first presenting the analysis of this dataset, per the source Description.txt).
+
+## Reading channels with units n/a in MNE-Python (added 17 Oct 2026)
+
+Channels whose unit is `n/a` (in channels.tsv and in the BrainVision headers) hold the source values unchanged; their physical unit is not stated by the source (see above). `mne_bids.read_raw_bids` / `mne.io.read_raw_brainvision` read them with scale 1, so MNE reports the stored numbers as volts (a value of 20 appears as 20 V, i.e. 2e7 µV). Treat these numbers as source units, not volts. Measured on 17 Oct 2026 (1 Hz high-pass, 60 s): EEG robust SD 4.8-8.8 units, DBS 4.0-7.4 units (likely µV, not confirmed).
