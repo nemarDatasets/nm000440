@@ -1,26 +1,26 @@
 name	type	units	low_cutoff	high_cutoff	sampling_frequency	group	status	status_description	description
-C3	EEG	n/a	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode C3 (common reference recording)
-C4	EEG	n/a	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode C4 (common reference recording)
+C3	EEG	µV	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode C3 (common reference recording)
+C4	EEG	µV	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode C4 (common reference recording)
 Cue	TRIG	n/a	n/a	n/a	1000.0	n/a	good	n/a	GO signal (Description.txt); rising edges written to events.tsv as go_cue
-Cz	EEG	n/a	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode Cz (common reference recording)
-Ext	EMG	n/a	n/a	n/a	1000.0	n/a	good	n/a	forearm extensor EMG
-FCz	EEG	n/a	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode FCz (common reference recording)
-Fdi	EMG	n/a	n/a	n/a	1000.0	n/a	good	n/a	first dorsal interosseous EMG
-Flex	EMG	n/a	n/a	n/a	1000.0	n/a	good	n/a	forearm flexor EMG
-Fz	EEG	n/a	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode Fz (common reference recording)
+Cz	EEG	µV	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode Cz (common reference recording)
+Ext	EMG	µV	n/a	n/a	1000.0	n/a	good	n/a	forearm extensor EMG
+FCz	EEG	µV	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode FCz (common reference recording)
+Fdi	EMG	µV	n/a	n/a	1000.0	n/a	good	n/a	first dorsal interosseous EMG
+Flex	EMG	µV	n/a	n/a	1000.0	n/a	good	n/a	forearm flexor EMG
+Fz	EEG	µV	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode Fz (common reference recording)
 JoyX	MISC	n/a	n/a	n/a	1000.0	n/a	good	n/a	joystick X coordinate
 JoyY	MISC	n/a	n/a	n/a	1000.0	n/a	good	n/a	joystick Y coordinate
-L0	DBS	n/a	n/a	n/a	1000.0	left STN	good	n/a	STN LFP, left hemisphere, contact 0 of a Medtronic 3389 lead, monopolar (common reference)
-L1	DBS	n/a	n/a	n/a	1000.0	left STN	good	n/a	STN LFP, left hemisphere, contact 1 of a Medtronic 3389 lead, monopolar (common reference)
-L2	DBS	n/a	n/a	n/a	1000.0	left STN	good	n/a	STN LFP, left hemisphere, contact 2 of a Medtronic 3389 lead, monopolar (common reference)
-L3	DBS	n/a	n/a	n/a	1000.0	left STN	good	n/a	STN LFP, left hemisphere, contact 3 of a Medtronic 3389 lead, monopolar (common reference)
+L0	DBS	µV	n/a	n/a	1000.0	left STN	good	n/a	STN LFP, left hemisphere, contact 0 of a Medtronic 3389 lead, monopolar (common reference)
+L1	DBS	µV	n/a	n/a	1000.0	left STN	good	n/a	STN LFP, left hemisphere, contact 1 of a Medtronic 3389 lead, monopolar (common reference)
+L2	DBS	µV	n/a	n/a	1000.0	left STN	good	n/a	STN LFP, left hemisphere, contact 2 of a Medtronic 3389 lead, monopolar (common reference)
+L3	DBS	µV	n/a	n/a	1000.0	left STN	good	n/a	STN LFP, left hemisphere, contact 3 of a Medtronic 3389 lead, monopolar (common reference)
 Mark	TRIG	n/a	n/a	n/a	1000.0	n/a	good	n/a	start-of-recording marker (Description.txt); written to events.tsv as recording_start
-Oz	EEG	n/a	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode Oz (common reference recording)
+Oz	EEG	µV	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode Oz (common reference recording)
 Pos	MISC	n/a	n/a	n/a	1000.0	n/a	good	n/a	joystick total displacement from the centre (Description.txt)
-Pz	EEG	n/a	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode Pz (common reference recording)
-R0	DBS	n/a	n/a	n/a	1000.0	right STN	good	n/a	STN LFP, right hemisphere, contact 0 of a Medtronic 3389 lead, monopolar (common reference)
-R1	DBS	n/a	n/a	n/a	1000.0	right STN	good	n/a	STN LFP, right hemisphere, contact 1 of a Medtronic 3389 lead, monopolar (common reference)
-R2	DBS	n/a	n/a	n/a	1000.0	right STN	good	n/a	STN LFP, right hemisphere, contact 2 of a Medtronic 3389 lead, monopolar (common reference)
-R3	DBS	n/a	n/a	n/a	1000.0	right STN	good	n/a	STN LFP, right hemisphere, contact 3 of a Medtronic 3389 lead, monopolar (common reference)
+Pz	EEG	µV	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode Pz (common reference recording)
+R0	DBS	µV	n/a	n/a	1000.0	right STN	good	n/a	STN LFP, right hemisphere, contact 0 of a Medtronic 3389 lead, monopolar (common reference)
+R1	DBS	µV	n/a	n/a	1000.0	right STN	good	n/a	STN LFP, right hemisphere, contact 1 of a Medtronic 3389 lead, monopolar (common reference)
+R2	DBS	µV	n/a	n/a	1000.0	right STN	good	n/a	STN LFP, right hemisphere, contact 2 of a Medtronic 3389 lead, monopolar (common reference)
+R3	DBS	µV	n/a	n/a	1000.0	right STN	good	n/a	STN LFP, right hemisphere, contact 3 of a Medtronic 3389 lead, monopolar (common reference)
 Trg	TRIG	n/a	n/a	n/a	1000.0	n/a	good	n/a	light-diode trigger (rise = trial start; Description.txt)
 Virtual	MISC	n/a	n/a	n/a	1000.0	n/a	good	n/a	release channel 'Virtual', not described in Description.txt

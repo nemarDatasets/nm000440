@@ -60,3 +60,7 @@ Source (verbatim, Subjects): Torrecillos F et al. (2018), Modulation of beta bur
 ## Reading channels with units n/a in MNE-Python (added 17 Oct 2026)
 
 Channels whose unit is `n/a` (in channels.tsv and in the BrainVision headers) hold the source values unchanged; their physical unit is not stated by the source (see above). `mne_bids.read_raw_bids` / `mne.io.read_raw_brainvision` read them with scale 1, so MNE reports the stored numbers as volts (a value of 20 appears as 20 V, i.e. 2e7 µV). Treat these numbers as source units, not volts. Measured on 17 Oct 2026 (1 Hz high-pass, 60 s): EEG robust SD 4.8-8.8 units, DBS 4.0-7.4 units (likely µV, not confirmed).
+
+## Units (updated 18 Oct 2026)
+
+DBS, EEG, EMG channels of 12 recordings now say µV in channels.tsv and in the BrainVision headers. Before, the unit was `n/a`, which MNE reads as volts (values 10^6 too large). Evidence: the recordings were made with a TMSi Porti amplifier (which records in µV) and exported through Spike2 without a unit; the sister BNDU release on the same platform and pipeline (nm000441) states µV after Fischer et al. 2018; robust SD after a 1 Hz high-pass: EEG 4-11, STN LFP 2.6-8, EMG up to 42 µV (only µV is physiologically possible). TRIG and MISC channels (cue, joystick, photodiode) stay n/a. Confidence: medium. Sample values (.eeg) are unchanged.
