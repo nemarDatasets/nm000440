@@ -218,9 +218,16 @@ wrist/forearm) and released the data downsampled to 1000 Hz as FieldTrip structu
 - Funding (record): Medical Research Council (MR/P012272/1, MC_UU_12024/1), Rosetrees Trust, NIHR Oxford Biomedical Research Centre.
 
 ## Licence
-CC BY-NC-SA 4.0. The Cambium record page and its download form state CC BY-SA 4.0, but the License.txt inside the released zip
-is the CC BY-NC-SA 4.0 legal code. We apply the more restrictive of the two (BY-NC-SA). The release's License.txt is in
-sourcedata/bndu/.
+CC BY-NC-SA 4.0. The sources disagree (checked Oct 2026):
+- License.txt inside the released zip (copy in sourcedata/bndu/) is the CC BY-NC-SA 4.0 legal code; its first line reads
+  "Attribution-NonCommercial-ShareAlike 4.0 International".
+- The archive record that the DOI resolves to (Oxford University Research Archive, doi:10.5287/bodleian:rbR9ARpjB) states under
+  "Terms of use": "Licence: CC Attribution-NonCommercial-ShareAlike (CC BY-NC-SA)"; its DataCite metadata gives the
+  rights as "Bespoke licence" with the URI https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt.
+- The MRC BNDU data-sharing page of the dataset (https://data.mrc.ox.ac.uk/data-set/simultaneous-stn-lfps-and-eegs-human-patients-during-finger-joystick-movement-task) states under "Terms":
+  "Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)".
+We apply CC BY-NC-SA 4.0, the licence of the released files and of the archive record (and the more restrictive one: no
+commercial use). Only the data owners can reconcile the MRC BNDU page with it.
 
 ## Contents
 - {len(rep['recordings'])} patients (`sub-01`..`sub-12` = release files Sub01..Sub12), one continuous recording each
