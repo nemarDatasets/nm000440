@@ -1,5 +1,5 @@
 {
-  "Name": "Simultaneous STN LFPs and EEG during a finger joystick task (Torrecillos-2018-modulation-10.1523/jneurosci.1314-18.2018)",
+  "Name": "Simultaneous STN LFPs and EEG during a finger joystick task",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-NC-SA-4.0",
@@ -49,5 +49,6 @@
       "Name": "b3w12_convert_joystick.py",
       "Description": "Repackaging to BrainVision float32 with values unchanged; GO-cue and recording-start events from the release trigger channels; code in code/."
     }
-  ]
+  ],
+  "Version": "1.0.2"
 }
