@@ -1,5 +1,5 @@
 {
-  "Name": "Simultaneous STN LFPs and EEG during a finger joystick task",
+  "Name": "Simultaneous STN LFPs and EEG during a finger joystick task (Torrecillos et al. 2018) - DERIVATIVE",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-NC-SA-4.0",
@@ -35,7 +35,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5287/bodleian:rbR9ARpjB",
+      "DOI": "10.5287/bodleian:rbR9ARpjB",
       "URL": "https://data.mrc.ox.ac.uk/data-set/simultaneous-stn-lfps-and-eegs-human-patients-during-finger-joystick-movement-task",
       "Version": "2019 release (STN_LFP_and_EEG_Joystick.zip, sha256 89ee1e63...)"
     }
@@ -50,5 +50,5 @@
       "Description": "Repackaging to BrainVision float32 with values unchanged; GO-cue and recording-start events from the release trigger channels; code in code/."
     }
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }

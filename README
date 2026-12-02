@@ -8,6 +8,11 @@ fast out-and-back movement towards it, 50 trials per patient. The data were firs
 THIS IS A DERIVATIVE DATASET. The authors recorded at 2048 Hz (TMSi Porti, low-pass 550 Hz, common reference, ground on the
 wrist/forearm) and released the data downsampled to 1000 Hz as FieldTrip structures. The values are repackaged unchanged.
 
+
+## Citation and contact
+
+Flavie Torrecillos, Peter Brown, Huiling Tan. "Simultaneous STN LFPs and EEG during a finger joystick task (Torrecillos et al. 2018) - DERIVATIVE". https://data.mrc.ox.ac.uk/data-set/simultaneous-stn-lfps-and-eegs-human-patients-during-finger-joystick-movement-task. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 - Torrecillos F, Brown P, Tan H. "Simultaneous STN LFPs and EEGs from Human patients during a finger joystick movement task".
   University of Oxford (MRC Brain Network Dynamics Unit data sharing platform), 2019. doi:10.5287/bodleian:rbR9ARpjB
@@ -71,3 +76,12 @@ Channels whose unit is `n/a` (in channels.tsv and in the BrainVision headers) ho
 ## Units (updated 18 Oct 2026)
 
 DBS, EEG, EMG channels of 12 recordings now say µV in channels.tsv and in the BrainVision headers. Before, the unit was `n/a`, which MNE reads as volts (values 10^6 too large). Evidence: the recordings were made with a TMSi Porti amplifier (which records in µV) and exported through Spike2 without a unit; the sister BNDU release on the same platform and pipeline (nm000441) states µV after Fischer et al. 2018; robust SD after a 1 Hz high-pass: EEG 4-11, STN LFP 2.6-8, EMG up to 42 µV (only µV is physiologically possible). TRIG and MISC channels (cue, joystick, photodiode) stay n/a. Confidence: medium. Sample values (.eeg) are unchanged.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-NC-SA-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Twelve patients (5 females) with PD gave their written informed consent to participate in the experiment, which was approved by the local ethics committees..
+
+## At a glance
+
+- 12 participant(s); task(s): joystick (conversion is signal-identical; details in Conversion below).
