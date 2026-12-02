@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Simultaneous STN LFPs and EEG during a finger joystick task",
-  "description": "Simultaneous subthalamic nucleus local field potentials and scalp EEG recorded from 12 patients with Parkinson's disease a few days after deep brain stimulation surgery, while the leads were externalised. Patients performed a visually cued right-hand finger-joystick reaching task (50 trials each). This is a BIDS-formatted derivative of the 2019 University of Oxford release, with values repackaged unchanged from the original data first analysed in Torrecillos et al. (2018).",
-  "methods_description": "Recordings were made with a TMSi Porti amplifier at 2048 Hz (low-pass 550 Hz, common reference) and released downsampled to 1000 Hz as FieldTrip structures. Channels include 8 monopolar STN contacts per patient (Medtronic 3389), EEG (Fz, FCz, Cz, Pz, Oz, C3, C4), EMG, joystick position and trigger channels. Patients made fast out-and-back joystick movements after a visual GO cue. The data were repackaged to BrainVision format with GO-cue events extracted from the trigger channels.",
+  "title": "Simultaneous STN LFPs and EEG during a finger joystick task (Torrecillos et al. 2018) - DERIVATIVE",
+  "description": "Simultaneous subthalamic nucleus (STN) local field potentials and scalp EEG recorded from 12 patients with Parkinson's disease a few days after deep brain stimulation surgery, while the leads were externalised. Patients performed a visually cued finger-joystick reaching task with the right hand (50 trials each). This is a signal-identical BIDS conversion of the original release, downsampled to 1000 Hz, first analysed in Torrecillos et al. (2018).",
+  "methods_description": "Recordings were made with a TMSi Porti amplifier at 2048 Hz (low-pass 550 Hz, common reference), exported via Spike2 and downsampled to 1000 Hz in FieldTrip. Channels include 8 monopolar STN contacts (Medtronic 3389), EEG (Fz, FCz, Cz, Pz, Oz, C3, C4), EMG, joystick position, and trigger channels. Patients made fast out-and-back movements towards a green target after a GO cue.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -99,5 +99,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "18b544cf1a32a749ebf3fd4340d94ed5a81684e85aac6b0c66af43ed1ed189db"
+  "source_hash": "bbea3abe89320603682d2178b06585e6161c69df6db9ee8d56f9508c65caf5c5"
 }
