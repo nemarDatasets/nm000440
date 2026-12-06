@@ -1,3 +1,6 @@
+1.0.4 2026-12-06
+  - events.json: column descriptions added (enrich_events).
+
 1.0.3 2026-12-02
   - Enrichment: Name 'Simultaneous STN LFPs and EEG during a finger joystick task' -> author title.
   - Enrichment: SourceDatasets DOI bare.
