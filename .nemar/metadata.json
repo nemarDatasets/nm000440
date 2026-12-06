@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous STN LFPs and EEG during a finger joystick task (Torrecillos et al. 2018) - DERIVATIVE",
-  "description": "Simultaneous subthalamic nucleus (STN) local field potentials and scalp EEG recorded from 12 patients with Parkinson's disease a few days after deep brain stimulation surgery, while the leads were externalised. Patients performed a visually cued finger-joystick reaching task with the right hand (50 trials each). This is a signal-identical BIDS conversion of the original release, downsampled to 1000 Hz, first analysed in Torrecillos et al. (2018).",
-  "methods_description": "Recordings were made with a TMSi Porti amplifier at 2048 Hz (low-pass 550 Hz, common reference), exported via Spike2 and downsampled to 1000 Hz in FieldTrip. Channels include 8 monopolar STN contacts (Medtronic 3389), EEG (Fz, FCz, Cz, Pz, Oz, C3, C4), EMG, joystick position, and trigger channels. Patients made fast out-and-back movements towards a green target after a GO cue.",
+  "description": "Simultaneous local field potentials from the subthalamic nucleus (STN) and scalp EEG were recorded from 12 patients with Parkinson's disease a few days after deep brain stimulation surgery, while the leads were externalised. Patients performed a visually cued right-hand finger-joystick reaching task (50 trials each) after a GO cue. This is a signal-identical BIDS derivative of the original release, repackaged to BrainVision format at 1000 Hz, and it supports studies of subthalamic beta bursts and motor performance.",
+  "methods_description": "Recordings were made with a TMSi Porti amplifier at 2048 Hz (low-pass 550 Hz, common reference, ground on the wrist/forearm) and exported via Spike2. They were downsampled to 1000 Hz in FieldTrip. Channels include 8 monopolar STN contacts per patient, 7 scalp EEG channels, EMG, joystick position and trigger channels. GO-cue events were derived from the trigger channels.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -99,5 +99,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "bbea3abe89320603682d2178b06585e6161c69df6db9ee8d56f9508c65caf5c5"
+  "source_hash": "87901153d7cad3fc92a6129f8a085a739936c8dc8cb35fba8beb316e1d744b28"
 }
