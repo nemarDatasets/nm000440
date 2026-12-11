@@ -1,0 +1,5 @@
+{
+  "Name": "NeuralReport QC: Simultaneous STN LFPs and EEG during a finger joystick task (Torrecillos et al. 2018) - DERIVATIVE",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative"
+}
