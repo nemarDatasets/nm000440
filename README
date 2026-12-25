@@ -1,5 +1,7 @@
 # Simultaneous STN LFPs and EEG during a finger joystick task (Torrecillos et al. 2018) - DERIVATIVE
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 Local field potentials from the subthalamic nucleus (STN) and simultaneous scalp EEG recorded from 12 patients with
 Parkinson's disease (5 female) a few days after DBS surgery, while the leads were externalised. Patients performed a visually
 cued finger-joystick reaching task with the right hand: after a GO cue (a green target at one of three positions) they made a
