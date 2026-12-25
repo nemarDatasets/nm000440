@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous STN LFPs and EEG during a finger joystick task (Torrecillos et al. 2018) - DERIVATIVE",
-  "description": "Simultaneous local field potentials from the subthalamic nucleus (STN) and scalp EEG recorded in 12 patients with Parkinson's disease a few days after deep brain stimulation surgery, while the leads were externalised. Patients performed a visually cued finger-joystick reaching task with the right hand (50 trials each). This is a signal-identical BIDS derivative of the original release, repackaged to BrainVision format at 1000 Hz.",
-  "methods_description": "Recordings were made with a TMSi Porti amplifier at 2048 Hz (low-pass 550 Hz, common reference) and released downsampled to 1000 Hz as FieldTrip structures. Each recording has 8 monopolar STN contacts, 7 scalp EEG channels, EMG where recorded, and trigger and joystick channels. GO-cue events are derived from the trigger channel.",
+  "description": "Simultaneous subthalamic nucleus (STN) local field potentials and scalp EEG recorded from 12 patients with Parkinson's disease a few days after deep brain stimulation surgery, while the leads were externalised. Patients performed a visually cued finger-joystick reaching task with the right hand (50 trials each). This is a signal-identical BIDS derivative of the original release, downsampled to 1000 Hz and repackaged to BrainVision format.",
+  "methods_description": "Recordings were made with a TMSi Porti amplifier at 2048 Hz (low-pass 550 Hz, common reference) from 8 monopolar STN contacts per patient, scalp EEG (Fz, FCz, Cz, Pz, Oz, C3, C4), EMG and joystick/trigger channels. Data were exported via Spike2, downsampled to 1000 Hz in FieldTrip, and repackaged unchanged to BrainVision float32 with GO-cue events derived from the trigger channels.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -94,14 +94,12 @@
     ".eeg",
     ".html",
     ".json",
-    ".mat",
     ".md",
     ".py",
     ".tsv",
-    ".txt",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "9e27c587a34dec3b087ff7428c1f3508c6ef3883f1a50f907f2bb97ee895dfd5"
+  "source_hash": "c21173f8bfdaa6f40dc0c92d1f92027910c35b21eec8cd312fe70257f771a254"
 }
