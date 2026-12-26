@@ -1,7 +1,6 @@
 {
  "recordings": [
   {
-   "src": "Sub01.mat",
    "sub": "sub-01",
    "stem": "sub-01_task-joystick",
    "n_ch": 19,
@@ -45,7 +44,6 @@
    "roundtrip_ok": true
   },
   {
-   "src": "Sub02.mat",
    "sub": "sub-02",
    "stem": "sub-02_task-joystick",
    "n_ch": 22,
@@ -92,7 +90,6 @@
    "roundtrip_ok": true
   },
   {
-   "src": "Sub03.mat",
    "sub": "sub-03",
    "stem": "sub-03_task-joystick",
    "n_ch": 24,
@@ -141,7 +138,6 @@
    "roundtrip_ok": true
   },
   {
-   "src": "Sub04.mat",
    "sub": "sub-04",
    "stem": "sub-04_task-joystick",
    "n_ch": 24,
@@ -190,7 +186,6 @@
    "roundtrip_ok": true
   },
   {
-   "src": "Sub05.mat",
    "sub": "sub-05",
    "stem": "sub-05_task-joystick",
    "n_ch": 25,
@@ -240,7 +235,6 @@
    "roundtrip_ok": true
   },
   {
-   "src": "Sub06.mat",
    "sub": "sub-06",
    "stem": "sub-06_task-joystick",
    "n_ch": 23,
@@ -288,7 +282,6 @@
    "roundtrip_ok": true
   },
   {
-   "src": "Sub07.mat",
    "sub": "sub-07",
    "stem": "sub-07_task-joystick",
    "n_ch": 20,
@@ -333,7 +326,6 @@
    "roundtrip_ok": true
   },
   {
-   "src": "Sub08.mat",
    "sub": "sub-08",
    "stem": "sub-08_task-joystick",
    "n_ch": 28,
@@ -386,7 +378,6 @@
    "roundtrip_ok": true
   },
   {
-   "src": "Sub09.mat",
    "sub": "sub-09",
    "stem": "sub-09_task-joystick",
    "n_ch": 21,
@@ -432,7 +423,6 @@
    "roundtrip_ok": true
   },
   {
-   "src": "Sub10.mat",
    "sub": "sub-10",
    "stem": "sub-10_task-joystick",
    "n_ch": 20,
@@ -477,7 +467,6 @@
    "roundtrip_ok": true
   },
   {
-   "src": "Sub11.mat",
    "sub": "sub-11",
    "stem": "sub-11_task-joystick",
    "n_ch": 22,
@@ -524,7 +513,6 @@
    "roundtrip_ok": true
   },
   {
-   "src": "Sub12.mat",
    "sub": "sub-12",
    "stem": "sub-12_task-joystick",
    "n_ch": 21,
@@ -568,212 +556,6 @@
    ],
    "max_rel_err": 0.0,
    "roundtrip_ok": true
-  }
- ],
- "sourcedata_scrub": [
-  {
-   "file": "Sub01.mat",
-   "header_changed": true,
-   "calltime_old_ymd": [
-    2018.0,
-    4.0,
-    20.0
-   ],
-   "calltime_new_ymd": [
-    2018.0,
-    4.0,
-    1.0
-   ],
-   "signal_identical": true,
-   "src_sha256": "9974318191593618f165095c1f7ff96a28e31c85cdc79b92d4abc66f691e2dde",
-   "sourcedata_sha256": "9be4a388d279641ffc6f18b83ce2786213a3b29fb97cf4f544a48c025c1e4666"
-  },
-  {
-   "file": "Sub02.mat",
-   "header_changed": true,
-   "calltime_old_ymd": [
-    2018.0,
-    4.0,
-    20.0
-   ],
-   "calltime_new_ymd": [
-    2018.0,
-    4.0,
-    1.0
-   ],
-   "signal_identical": true,
-   "src_sha256": "591b100f607e396c063a38d833d5a20308ced06be83af7a1d8dd6c391b5a45fb",
-   "sourcedata_sha256": "10aeac33a53e9892190d15ffee1cdee2b3b655075f74b0296765c9b0a349ccd0"
-  },
-  {
-   "file": "Sub03.mat",
-   "header_changed": true,
-   "calltime_old_ymd": [
-    2018.0,
-    4.0,
-    20.0
-   ],
-   "calltime_new_ymd": [
-    2018.0,
-    4.0,
-    1.0
-   ],
-   "signal_identical": true,
-   "src_sha256": "f1027de08c01355caf7751e10f03122b11bd07bd3f55b349e773d57994a0bc4e",
-   "sourcedata_sha256": "a075b880bd158b847d0ef4fe62eabbe4d508a9f78510519a35e55d5927631d0d"
-  },
-  {
-   "file": "Sub04.mat",
-   "header_changed": true,
-   "calltime_old_ymd": [
-    2018.0,
-    4.0,
-    20.0
-   ],
-   "calltime_new_ymd": [
-    2018.0,
-    4.0,
-    1.0
-   ],
-   "signal_identical": true,
-   "src_sha256": "7f97890ba3ff01d6b66ba204210e331c4988473a0e861e0b51bdbeb12eb66179",
-   "sourcedata_sha256": "bd9c3b85c274d36d829128e503d564fa1aa239e97251a8e47004cd68f4d91438"
-  },
-  {
-   "file": "Sub05.mat",
-   "header_changed": true,
-   "calltime_old_ymd": [
-    2018.0,
-    4.0,
-    20.0
-   ],
-   "calltime_new_ymd": [
-    2018.0,
-    4.0,
-    1.0
-   ],
-   "signal_identical": true,
-   "src_sha256": "3c82e4b643bbbbc249fb82024bf8dc3e1b7039f0795dcf34de793a1f4a80c07c",
-   "sourcedata_sha256": "a64e32af74ab905e84d0cf203f9de401135bcd29b17102c6f336e0c82a24157e"
-  },
-  {
-   "file": "Sub06.mat",
-   "header_changed": true,
-   "calltime_old_ymd": [
-    2018.0,
-    4.0,
-    20.0
-   ],
-   "calltime_new_ymd": [
-    2018.0,
-    4.0,
-    1.0
-   ],
-   "signal_identical": true,
-   "src_sha256": "f875d7a0abdc8ed4582bad3925e48f7889996a731ab969273cea43f7b9b75e34",
-   "sourcedata_sha256": "b38ca76a799eb0a1bba93e6d63de08af338693cc43365e5f4995afaec6edda78"
-  },
-  {
-   "file": "Sub07.mat",
-   "header_changed": true,
-   "calltime_old_ymd": [
-    2018.0,
-    4.0,
-    20.0
-   ],
-   "calltime_new_ymd": [
-    2018.0,
-    4.0,
-    1.0
-   ],
-   "signal_identical": true,
-   "src_sha256": "1690dcb8e4ef15fcb49918f53272bfa4411ac062273c95deb96165b11f129694",
-   "sourcedata_sha256": "de15f31800a60f388a55d265247ffe275662b20de46d0ce1933cbee9e151b801"
-  },
-  {
-   "file": "Sub08.mat",
-   "header_changed": true,
-   "calltime_old_ymd": [
-    2018.0,
-    4.0,
-    20.0
-   ],
-   "calltime_new_ymd": [
-    2018.0,
-    4.0,
-    1.0
-   ],
-   "signal_identical": true,
-   "src_sha256": "ac289e3303bfe3550470b278ec93cdd0c2ceff0608b743616e991d94d1cbdf2f",
-   "sourcedata_sha256": "c265570ac57993a9f9a3c90b37621b49c079f72fe71cfd6758edf59c778f087a"
-  },
-  {
-   "file": "Sub09.mat",
-   "header_changed": true,
-   "calltime_old_ymd": [
-    2018.0,
-    4.0,
-    20.0
-   ],
-   "calltime_new_ymd": [
-    2018.0,
-    4.0,
-    1.0
-   ],
-   "signal_identical": true,
-   "src_sha256": "f6de1f5544e8eed0b4709e203b97e2ff0328c5271cfef855c3015e2e493e3d26",
-   "sourcedata_sha256": "e3e366d45948b8c505411c76858cfb65c8535ecc7b622c7811cf63d32cf115e6"
-  },
-  {
-   "file": "Sub10.mat",
-   "header_changed": true,
-   "calltime_old_ymd": [
-    2018.0,
-    4.0,
-    20.0
-   ],
-   "calltime_new_ymd": [
-    2018.0,
-    4.0,
-    1.0
-   ],
-   "signal_identical": true,
-   "src_sha256": "5563fa5ec9f9c39c31e0fe36f878d906f7a4a4740d94003d6b1db87ed887556b",
-   "sourcedata_sha256": "cdc8f8358f3e5cf4cb502ad701b34f94ae090959334fdf629b26675230a588e5"
-  },
-  {
-   "file": "Sub11.mat",
-   "header_changed": true,
-   "calltime_old_ymd": [
-    2018.0,
-    4.0,
-    20.0
-   ],
-   "calltime_new_ymd": [
-    2018.0,
-    4.0,
-    1.0
-   ],
-   "signal_identical": true,
-   "src_sha256": "bb3a198dcabe43a8a4ea7ea877aa4bd2c223515f6d4d4bdb05777d50799adfe2",
-   "sourcedata_sha256": "ffb95fab2dc7d8f3bd86e2f3e734c81b46a59075b940dc53110c98f3fb64f0dd"
-  },
-  {
-   "file": "Sub12.mat",
-   "header_changed": true,
-   "calltime_old_ymd": [
-    2018.0,
-    4.0,
-    20.0
-   ],
-   "calltime_new_ymd": [
-    2018.0,
-    4.0,
-    1.0
-   ],
-   "signal_identical": true,
-   "src_sha256": "ee43808e6eeb2975ca5ce6134943b1d2e62d98e7aea110a668e04516b0e49ee7",
-   "sourcedata_sha256": "cf7a13c1ca523ca22458e0b42e7311e0839cfa296b4282239cafa10eb5f7108d"
   }
  ]
 }

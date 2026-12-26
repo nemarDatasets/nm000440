@@ -1,1 +1,38 @@
-/annex/objects/SHA256E-s818--34b84a8c8ddf5f136d01ba60c1ff698d44b5ee8212c2c0ae5866a4a55b2c40b3.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; Continuous FieldTrip data, float32. See README.md for inferred units.
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-02_task-joystick_ieeg.eeg
+MarkerFile=sub-02_task-joystick_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=22
+SamplingInterval=1000.0
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+Ch1=C3,,1.0,µV
+Ch2=C4,,1.0,µV
+Ch3=Cue,,1.0,n/a
+Ch4=Cz,,1.0,µV
+Ch5=Ext,,1.0,µV
+Ch6=FCz,,1.0,µV
+Ch7=Fdi,,1.0,µV
+Ch8=Flex,,1.0,µV
+Ch9=Fz,,1.0,µV
+Ch10=L0,,1.0,µV
+Ch11=L1,,1.0,µV
+Ch12=L2,,1.0,µV
+Ch13=L3,,1.0,µV
+Ch14=Mark,,1.0,n/a
+Ch15=Oz,,1.0,µV
+Ch16=Pos,,1.0,n/a
+Ch17=Pz,,1.0,µV
+Ch18=R0,,1.0,µV
+Ch19=R1,,1.0,µV
+Ch20=R2,,1.0,µV
+Ch21=R3,,1.0,µV
+Ch22=Trg,,1.0,n/a

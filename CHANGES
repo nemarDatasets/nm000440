@@ -1,3 +1,9 @@
+1.0.8	2026-12-26
+  - Documented the conflicting Oxford licence terms, release scope, channel counts and event coverage.
+  - Removed source filename links and processing dates from the conversion report and updated the converter.
+  - Replaced source filenames in BrainVision header comments with a note about signal units.
+  - Regenerated the NeuralReport quality summary for all 12 recordings.
+
 1.0.7	2026-12-26
   - README: corrected the channel units statement to match channels.tsv; removed outdated sections.
 
@@ -7,14 +13,14 @@
   - README: removed the description of source files that are no longer part of this copy.
   - code: removed a machine-specific default path.
 
-1.0.5  2026-12-11
+1.0.5	2026-12-11
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Ensure .gitattributes, LICENSE, and regular-Git NeuralReport QC summary.
 
-1.0.4 2026-12-06
+1.0.4	2026-12-06
   - events.json: column descriptions added (enrich_events).
 
-1.0.3 2026-12-02
+1.0.3	2026-12-02
   - Enrichment: Name 'Simultaneous STN LFPs and EEG during a finger joystick task' -> author title.
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
@@ -22,13 +28,13 @@
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
 
-1.0.2 2026-11-25
+1.0.2	2026-11-25
   - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Simultaneous STN LFPs and EEG during a finger joystick task'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
   - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
 
-1.0.1 2026-10-18
+1.0.1	2026-10-18
   - Units: DBS, EEG, EMG channels of 12 recordings declared µV in channels.tsv and the .vhdr headers (were n/a); data unchanged (fix-20261018).
   - (Oct 2026, external review by J. Gadonneix) README 'Licence': quotes the three sources (zip License.txt and the ORA archive record/DataCite: CC BY-NC-SA 4.0; MRC BNDU data-sharing page: CC BY-SA 4.0); the earlier text attributed BY-SA to the archive record. Licence unchanged (CC-BY-NC-SA-4.0); converter README template aligned (code/jfb1030_fix_nm000440.py).
 
-1.0.0 2026-10-08
+1.0.0	2026-10-08
   - Repackaging of Cambium doi:10.5287/bodleian:rbR9ARpjB (derivative) for NEMAR.

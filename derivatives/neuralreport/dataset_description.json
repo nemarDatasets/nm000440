@@ -1,5 +1,12 @@
 {
-  "Name": "NeuralReport QC: Simultaneous STN LFPs and EEG during a finger joystick task (Torrecillos et al. 2018) - DERIVATIVE",
+  "Name": "NeuralReport Quality Control & Feasibility Report",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "derivative"
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "neuralreport",
+      "Version": "0.1.0",
+      "CodeURL": "https://github.com/facebookresearch/neuroai"
+    }
+  ]
 }
