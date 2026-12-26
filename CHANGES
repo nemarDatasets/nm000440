@@ -1,3 +1,6 @@
+1.0.7	2026-12-26
+  - README: corrected the channel units statement to match channels.tsv; removed outdated sections.
+
 1.0.6	2026-12-26
   - Added the LICENSE file matching the License field.
   - participants: removed the source_file column.

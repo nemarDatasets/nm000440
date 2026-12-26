@@ -50,5 +50,5 @@
       "Description": "Repackaging to BrainVision float32 with values unchanged; GO-cue and recording-start events from the release trigger channels; code in code/."
     }
   ],
-  "Version": "1.0.6"
+  "Version": "1.0.7"
 }
