@@ -1,6 +1,6 @@
 {
-  "source_file": {
-    "Description": "File name in the Cambium release (STN_LFP_and_EEG_Joystick.zip)"
+  "participant_id": {
+    "Description": "Participant label"
   },
   "diagnosis": {
     "Description": "Parkinson's disease (record)"

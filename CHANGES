@@ -1,3 +1,9 @@
+1.0.6	2026-12-26
+  - Added the LICENSE file matching the License field.
+  - participants: removed the source_file column.
+  - README: removed the description of source files that are no longer part of this copy.
+  - code: removed a machine-specific default path.
+
 1.0.5  2026-12-11
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Ensure .gitattributes, LICENSE, and regular-Git NeuralReport QC summary.

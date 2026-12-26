@@ -1,6 +1,6 @@
 # Simultaneous STN LFPs and EEG during a finger joystick task (Torrecillos et al. 2018) - DERIVATIVE
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+The original source files are not part of this NEMAR copy; get them from the source record below.
 
 Local field potentials from the subthalamic nucleus (STN) and simultaneous scalp EEG recorded from 12 patients with
 Parkinson's disease (5 female) a few days after DBS surgery, while the leads were externalised. Patients performed a visually
@@ -25,7 +25,7 @@ Flavie Torrecillos, Peter Brown, Huiling Tan. "Simultaneous STN LFPs and EEG dur
 
 ## Licence
 CC BY-NC-SA 4.0. The sources disagree (checked Oct 2026):
-- License.txt inside the released zip (copy in sourcedata/bndu/) is the CC BY-NC-SA 4.0 legal code; its first line reads
+- License.txt inside the released zip is the CC BY-NC-SA 4.0 legal code; its first line reads
   "Attribution-NonCommercial-ShareAlike 4.0 International".
 - The archive record that the DOI resolves to (Oxford University Research Archive, doi:10.5287/bodleian:rbR9ARpjB) states under
   "Terms of use": "Licence: CC Attribution-NonCommercial-ShareAlike (CC BY-NC-SA)"; its DataCite metadata gives the
@@ -36,7 +36,7 @@ We apply CC BY-NC-SA 4.0, the licence of the released files and of the archive r
 commercial use). Only the data owners can reconcile the MRC BNDU page with it.
 
 ## Contents
-- 12 patients (`sub-01`..`sub-12` = release files Sub01..Sub12), one continuous recording each
+- 12 patients, one continuous recording each
   (`task-joystick`, 172-387 s, 0.74 h in total, 1000 Hz). Each file holds one continuous segment with a uniform time axis.
 - Channels (types in channels.tsv, release labels kept):
   - DBS: 8 monopolar STN contacts per patient (Medtronic 3389, labelled L0-L3/R0-R3 or L1-L4/R1-R4 depending on the
@@ -55,11 +55,6 @@ commercial use). Only the data owners can reconcile the MRC BNDU page with it.
   files 'Sub05_NoErr' ... 'Sub16_NoErr'), so we do not assign them. Group level (paper): 12 patients, 5 female, age 63.8 years
   (range 56-70), disease duration 10.8 years (range 4-17), all right handed, on usual dopaminergic medication, recorded 3-6 days
   after surgery.
-
-## sourcedata/bndu
-Description.txt, License.txt and the 12 original .mat files. Only the date-like processing metadata were changed: the MAT
-header 'Created on' date and FieldTrip cfg.callinfo.calltime (2018-04) have their day set to 01. The signal arrays are
-byte-identical to the release (checked). SHA-256 of the original and the edited files: code/conversion_report.json.
 
 ## Privacy
 No names, hospital identifiers or recording dates are in the release. The processing metadata carry the author's user name
