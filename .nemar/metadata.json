@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous STN LFPs and EEGs from Human patients during a finger joystick movement task",
-  "description": "This BIDS derivative contains simultaneous subthalamic nucleus (STN) local field potentials and scalp EEG recorded from 12 patients with Parkinson's disease. Participants made fast out-and-back finger joystick movements toward one of three visual targets. The release converts the original continuous FieldTrip recordings (1000 Hz) to BrainVision format with channel, electrode and event tables.",
-  "methods_description": "Recordings were acquired with a 32-channel TMSi Porti amplifier at 2048 Hz and exported via Spike2. They were downsampled to 1000 Hz in FieldTrip and converted to float32 BrainVision files, one per participant. Events (go cues and recording start) were derived from the Cue and Mark channels.",
+  "description": "Simultaneous subthalamic nucleus (STN) local field potentials and scalp EEG recorded from 12 people with Parkinson's disease performing fast out-and-back finger joystick movements toward one of three visual targets. This BIDS derivative converts the original 2019 Oxford release of continuous FieldTrip arrays (1000 Hz) into BrainVision files, with channel, electrode and event tables. The data support studies of subthalamic beta bursts and motor performance.",
+  "methods_description": "Recordings were acquired with a 32-channel TMSi Porti amplifier at 2048 Hz and exported via Spike2. They were downsampled to 1000 Hz in FieldTrip. Each recording includes eight monopolar STN contacts, seven scalp EEG sites, and joystick, trigger and optional EMG channels. Events were derived from the Cue channel (go_cue) and the Mark channel (recording_start).",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,16 +17,13 @@
   },
   "keywords": [
     {
-      "term": "subthalamic nucleus"
+      "term": "EEG"
     },
     {
       "term": "local field potential"
     },
     {
-      "term": "EEG"
-    },
-    {
-      "term": "beta bursts"
+      "term": "subthalamic nucleus"
     },
     {
       "term": "Parkinson Disease",
@@ -37,6 +34,9 @@
       "term": "Deep Brain Stimulation",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "beta bursts"
     },
     {
       "term": "joystick reaching task"
@@ -99,5 +99,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "9407ff9787e567076611c506fcf1430de88756948218c4b70cffe1a1e6c5a66d"
+  "source_hash": "5861e823ec8eba4ff2615b663aa08db7d7dcd1436d128a13d4b28e07398d0557"
 }
