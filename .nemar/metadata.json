@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous STN LFPs and EEG during a finger joystick task (Torrecillos et al. 2018) - DERIVATIVE",
-  "description": "Simultaneous subthalamic nucleus (STN) local field potentials and scalp EEG recorded from 12 patients with Parkinson's disease a few days after deep brain stimulation surgery, while the leads were externalised. Patients performed a visually cued finger-joystick reaching task with the right hand (50 trials each). This is a signal-identical BIDS derivative of the original release, downsampled to 1000 Hz and repackaged to BrainVision format.",
-  "methods_description": "Recordings were made with a TMSi Porti amplifier at 2048 Hz (low-pass 550 Hz, common reference) from 8 monopolar STN contacts per patient, scalp EEG (Fz, FCz, Cz, Pz, Oz, C3, C4), EMG and joystick/trigger channels. Data were exported via Spike2, downsampled to 1000 Hz in FieldTrip, and repackaged unchanged to BrainVision float32 with GO-cue events derived from the trigger channels.",
+  "description": "Simultaneous local field potentials from the subthalamic nucleus (STN) and scalp EEG recorded in 12 patients with Parkinson's disease a few days after deep brain stimulation surgery, while the leads were externalised. Patients performed a visually cued finger-joystick reaching task with the right hand (50 trials each). This is a signal-identical BIDS derivative of the original release, downsampled to 1000 Hz.",
+  "methods_description": "Recordings were made with a TMSi Porti amplifier at 2048 Hz (low-pass 550 Hz, common reference) and released downsampled to 1000 Hz as FieldTrip structures. Eight monopolar STN contacts per patient, seven scalp EEG channels (Fz, FCz, Cz, Pz, Oz, C3, C4), EMG, joystick position and trigger channels were recorded. The values were repackaged to BrainVision format unchanged.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -88,7 +88,7 @@
     "ieeg"
   ],
   "sizes": [
-    "468 MB (49 files)"
+    "229 MB (37 files)"
   ],
   "formats": [
     ".eeg",
@@ -101,5 +101,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c21173f8bfdaa6f40dc0c92d1f92027910c35b21eec8cd312fe70257f771a254"
+  "source_hash": "ca7169d2afcde601de88c0a52c38708e0b36149eadac3ff5df68dc82b8557553"
 }
