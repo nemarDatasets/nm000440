@@ -22,7 +22,7 @@ Oxford’s Cambium page for the same DOI lists [CC BY-SA 4.0](https://creativeco
 
 Each `sub-*/ieeg/` directory contains a BrainVision header (`.vhdr`), sample file (`.eeg`) and marker file (`.vmrk`). The accompanying JSON describes acquisition and the TSV tables list channels, contacts and events. Each participant’s scans table points to the header. The root `task-joystick_events.json` defines the event labels.
 
-The conversion script is `code/b3w12_convert_joystick.py`. Its numerical checks are in `code/conversion_report.json`. The quality report is `derivatives/neuralreport/report.html`.
+The conversion script is `code/b3w12_convert_joystick.py`. Its numerical checks are in removed internal conversion report. The quality report is `derivatives/neuralreport/report.html`.
 
 ## Recordings and events
 
