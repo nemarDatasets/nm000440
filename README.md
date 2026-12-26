@@ -18,6 +18,12 @@ The 2019 archive’s `License.txt` begins “Attribution-NonCommercial-ShareAlik
 
 Oxford’s Cambium page for the same DOI lists [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), which permits commercial reuse. Both licences require attribution and ShareAlike. The commercial-use terms conflict. Public redistribution of this conversion is on hold pending confirmation from Oxford or the rights holder of the terms for both the original archive and this BIDS derivative.
 
+## File layout
+
+Each `sub-*/ieeg/` directory contains a BrainVision header (`.vhdr`), sample file (`.eeg`) and marker file (`.vmrk`). The accompanying JSON describes acquisition and the TSV tables list channels, contacts and events. Each participant’s scans table points to the header. The root `task-joystick_events.json` defines the event labels.
+
+The conversion script is `code/b3w12_convert_joystick.py`. Its numerical checks are in `code/conversion_report.json`. The quality report is `derivatives/neuralreport/report.html`.
+
 ## Recordings and events
 
 The paper reports acquisition with a 32-channel TMSi Porti amplifier at 2048 Hz, with a 550 Hz low-pass filter and common average reference for the LFPs. Oxford describes common reference rejection for EEG and LFP. The authors released continuous FieldTrip arrays at 1000 Hz. Conversion stored the samples as float32 at that rate. Recordings span 172.354–386.992 seconds and total 0.743 hours.

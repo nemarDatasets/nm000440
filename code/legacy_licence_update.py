@@ -1,4 +1,4 @@
-"""jfb1030 licence-evidence fix for the MRC BNDU STN joystick dataset (external review by J. Gadonneix, Oct 2026).
+"""Historical licence update for the MRC BNDU STN joystick dataset (external review by J. Gadonneix, Oct 2026).
 Historical patch for the original README. The current Markdown edition supersedes it.
 The licence stays CC-BY-NC-SA-4.0 (dataset_description.json unchanged). The README 'Licence' paragraph is replaced by one that
 quotes every source checked in Oct 2026 (the earlier text called the BY-SA page the 'Cambium record page', but the archive record
@@ -10,7 +10,7 @@ ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.pat
 os.chdir(ROOT)
 if os.path.isfile("README.md"):
     sys.exit(0)
-NM, DOI, MRCURL, CONV = "nm000440", "10.5287/bodleian:rbR9ARpjB", "https://data.mrc.ox.ac.uk/data-set/simultaneous-stn-lfps-and-eegs-human-patients-during-finger-joystick-movement-task", "code/b3w12_convert_joystick.py"
+DOI, MRCURL, CONV = "10.5287/bodleian:rbR9ARpjB", "https://data.mrc.ox.ac.uk/data-set/simultaneous-stn-lfps-and-eegs-human-patients-during-finger-joystick-movement-task", "code/b3w12_convert_joystick.py"
 changed = []
 OLD = """CC BY-NC-SA 4.0. The Cambium record page and its download form state CC BY-SA 4.0, but the License.txt inside the released zip
 is the CC BY-NC-SA 4.0 legal code. We apply the more restrictive of the two (BY-NC-SA). The release's License.txt is in
@@ -38,7 +38,7 @@ if NEW not in src:
 ch = open("CHANGES", encoding="utf-8").read()
 bullet = ("  - (Oct 2026, external review by J. Gadonneix) README 'Licence': quotes the three sources (zip License.txt and the ORA archive "
           "record/DataCite: CC BY-NC-SA 4.0; MRC BNDU data-sharing page: CC BY-SA 4.0); the earlier text attributed BY-SA to the archive record. "
-          f"Licence unchanged (CC-BY-NC-SA-4.0); converter README template aligned (code/jfb1030_fix_{NM}.py).")
+          f"Licence unchanged (CC-BY-NC-SA-4.0); converter README template aligned (code/legacy_licence_update.py).")
 if bullet not in ch:
     lines = ch.split("\n"); i = 1
     while i < len(lines) and lines[i].startswith("  "):
