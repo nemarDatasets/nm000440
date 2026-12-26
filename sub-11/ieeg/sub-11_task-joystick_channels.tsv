@@ -6,7 +6,7 @@ Cz	EEG	µV	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode Cz (common reference 
 Ext	EMG	µV	n/a	n/a	1000.0	n/a	good	n/a	forearm extensor EMG
 FCz	EEG	µV	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode FCz (common reference recording)
 Fdi	EMG	µV	n/a	n/a	1000.0	n/a	good	n/a	first dorsal interosseous EMG
-Flex	EMG	µV	n/a	n/a	1000.0	n/a	good	n/a	forearm flexor EMG
+Flex	EMG	µV	n/a	n/a	1000.0	n/a	bad	flat signal	forearm flexor EMG
 Fz	EEG	µV	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode Fz (common reference recording)
 JoyX	MISC	n/a	n/a	n/a	1000.0	n/a	good	n/a	joystick X coordinate
 JoyY	MISC	n/a	n/a	n/a	1000.0	n/a	good	n/a	joystick Y coordinate

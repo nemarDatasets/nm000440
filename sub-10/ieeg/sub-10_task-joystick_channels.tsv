@@ -4,8 +4,8 @@ C3	EEG	µV	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode C3 (common reference 
 C4	EEG	µV	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode C4 (common reference recording)
 Cue	TRIG	n/a	n/a	n/a	1000.0	n/a	good	n/a	GO signal (Description.txt); rising edges written to events.tsv as go_cue
 Cz	EEG	µV	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode Cz (common reference recording)
-FCz	EEG	µV	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode FCz (common reference recording)
-Fz	EEG	µV	n/a	n/a	1000.0	n/a	good	n/a	scalp EEG electrode Fz (common reference recording)
+FCz	EEG	µV	n/a	n/a	1000.0	n/a	bad	flat signal	scalp EEG electrode FCz (common reference recording)
+Fz	EEG	µV	n/a	n/a	1000.0	n/a	bad	flat signal	scalp EEG electrode Fz (common reference recording)
 IndE	MISC	n/a	n/a	n/a	1000.0	n/a	good	n/a	release channel 'IndE', not described in Description.txt
 L1	DBS	µV	n/a	n/a	1000.0	left STN	good	n/a	STN LFP, left hemisphere, contact 1 of a Medtronic 3389 lead, monopolar (common reference)
 L2	DBS	µV	n/a	n/a	1000.0	left STN	good	n/a	STN LFP, left hemisphere, contact 2 of a Medtronic 3389 lead, monopolar (common reference)
