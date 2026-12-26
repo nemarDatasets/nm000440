@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Simultaneous STN LFPs and EEG during a finger joystick task (Torrecillos et al. 2018) - DERIVATIVE",
-  "description": "This BIDS derivative provides simultaneous subthalamic nucleus (STN) local field potentials and scalp EEG recorded from 12 people with Parkinson's disease. Participants made fast out-and-back finger joystick movements toward one of three visual targets. The original MATLAB/FieldTrip recordings were converted to continuous BrainVision files with channel, electrode and event tables.",
-  "methods_description": "Recordings used a 32-channel TMSi Porti amplifier at 2048 Hz, exported via Spike2 and downsampled to 1000 Hz in FieldTrip. Each recording includes eight monopolar STN contacts and seven scalp EEG sites, plus trigger, joystick, and optional EMG channels. Data were converted to float32 BrainVision format, with go_cue and recording_start events derived from the Cue and Mark channels.",
+  "title": "Simultaneous STN LFPs and EEGs from Human patients during a finger joystick movement task",
+  "description": "This BIDS derivative contains simultaneous subthalamic nucleus (STN) local field potentials and scalp EEG recorded from 12 patients with Parkinson's disease. Participants made fast out-and-back finger joystick movements toward one of three visual targets. The release converts the original continuous FieldTrip recordings (1000 Hz) to BrainVision format with channel, electrode and event tables.",
+  "methods_description": "Recordings were acquired with a 32-channel TMSi Porti amplifier at 2048 Hz and exported via Spike2. They were downsampled to 1000 Hz in FieldTrip and converted to float32 BrainVision files, one per participant. Events (go cues and recording start) were derived from the Cue and Mark channels.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -34,7 +34,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
-      "term": "deep brain stimulation"
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
     },
     {
       "term": "joystick reaching task"
@@ -97,5 +99,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4362c2fc23249c757d5b80222a2fb455b7bde59f3b7188344c35e3f9df5955f2"
+  "source_hash": "9407ff9787e567076611c506fcf1430de88756948218c4b70cffe1a1e6c5a66d"
 }
