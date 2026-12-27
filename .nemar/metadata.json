@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Simultaneous STN LFPs and EEG during a finger joystick task (Torrecillos et al. 2018) - DERIVATIVE",
-  "description": "This BIDS derivative contains simultaneous subthalamic nucleus (STN) local field potentials and scalp EEG recorded from 12 people with Parkinson's disease during a finger joystick reaching task. Participants made fast out-and-back movements toward one of three visual targets. The original MATLAB/FieldTrip recordings (1000 Hz) were converted to continuous BrainVision files with channel, electrode and event tables.",
-  "methods_description": "Recordings were acquired with a 32-channel TMSi Porti amplifier at 2048 Hz and exported via Spike2, then downsampled to 1000 Hz in FieldTrip. Each recording includes eight monopolar STN contacts, seven scalp EEG sites, and trigger, joystick and optional EMG channels. Continuous arrays were converted to BrainVision float32 format, and events were derived from the Cue and Mark channels.",
+  "title": "Simultaneous STN LFPs and EEGs from Human patients during a finger joystick movement task",
+  "description": "This BIDS derivative contains simultaneous subthalamic nucleus (STN) local field potentials and scalp EEG recorded from 12 people with Parkinson's disease during a right-hand finger joystick reaching task toward one of three visual targets. Continuous recordings were converted from the original FieldTrip/MATLAB release into BrainVision format with channel, electrode and event tables. The data support study of beta bursts in the basal ganglia and their relationship to motor performance.",
+  "methods_description": "Recordings were acquired with a 32-channel TMSi Porti amplifier at 2048 Hz, exported via Spike2 and downsampled to 1000 Hz in FieldTrip. Each recording includes eight monopolar STN contacts and seven scalp EEG sites, plus joystick, trigger and optional EMG channels. Go-cue events were derived from the Cue channel and recording starts from Mark.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -20,12 +20,10 @@
       "term": "EEG"
     },
     {
-      "term": "local field potentials"
+      "term": "local field potential"
     },
     {
-      "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+      "term": "subthalamic nucleus"
     },
     {
       "term": "Parkinson Disease",
@@ -33,12 +31,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
-      "term": "beta bursts"
-    },
-    {
       "term": "Deep Brain Stimulation",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "beta bursts"
     },
     {
       "term": "joystick reaching task"
@@ -101,5 +99,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "52513e552994f17bb4594b07d4f9a50f6b0d41fb26c456e9050a8639a97216c2"
+  "source_hash": "bf2c5b2c47fedcf7038ab96d7ac9e5a07d176f19b9bee989368d865d9687a49c"
 }
