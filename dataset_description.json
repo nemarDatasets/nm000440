@@ -1,5 +1,5 @@
 {
-  "Name": "Simultaneous STN LFPs and EEGs from Human patients during a finger joystick movement task",
+  "Name": "Simultaneous STN LFPs and EEG during a finger joystick task (Torrecillos et al. 2018) - DERIVATIVE",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-NC-SA-4.0",
@@ -50,5 +50,5 @@
       "Description": "Converted continuous FieldTrip arrays to BrainVision float32 and derived events from Cue and Mark where present."
     }
   ],
-  "Version": "1.0.9"
+  "Version": "1.0.10"
 }

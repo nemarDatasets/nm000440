@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Simultaneous STN LFPs and EEGs from Human patients during a finger joystick movement task`.
+Automated signal quality and feasibility summary for `Simultaneous STN LFPs and EEG during a finger joystick task (Torrecillos et al. 2018) - DERIVATIVE`.
 
 - **QC Status**: PASSED
 - **Modality**: IEEG

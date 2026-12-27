@@ -16,6 +16,6 @@ R1	DBS	µV	n/a	n/a	1000.0	right STN	good	n/a	STN LFP, right hemisphere, contact 
 R2	DBS	µV	n/a	n/a	1000.0	right STN	good	n/a	STN LFP, right hemisphere, contact 2 of a Medtronic 3389 lead, monopolar (common reference)
 R3	DBS	µV	n/a	n/a	1000.0	right STN	good	n/a	STN LFP, right hemisphere, contact 3 of a Medtronic 3389 lead, monopolar (common reference)
 R4	DBS	µV	n/a	n/a	1000.0	right STN	good	n/a	STN LFP, right hemisphere, contact 4 of a Medtronic 3389 lead, monopolar (common reference)
-Trg	TRIG	n/a	n/a	n/a	1000.0	n/a	good	n/a	light-diode trigger (rise = trial start; Description.txt)
+Trg	TRIG	n/a	n/a	n/a	1000.0	n/a	bad	flat signal	light-diode trigger (rise = trial start; Description.txt)
 X	MISC	n/a	n/a	n/a	1000.0	n/a	good	n/a	joystick X coordinate (release label X)
 Y	MISC	n/a	n/a	n/a	1000.0	n/a	good	n/a	joystick Y coordinate (release label Y)

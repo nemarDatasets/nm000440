@@ -86,8 +86,10 @@ for subn, fn in enumerate(SRC, 1):
     rel = np.max(np.abs(back - X), axis=1) / np.maximum(np.max(np.abs(X), axis=1), 1e-30)
     rt = back.shape == X.shape and bool(np.all(rel < 1e-6))
     rows = []
-    for n, (t, d), unit in zip(lab, types, units):
-        rows.append([n, t, unit, "n/a", "n/a", fs, ("left STN" if n[0] == "L" else "right STN") if t == "DBS" else "n/a", "good", "n/a", d])
+    for n, (t, d), unit, signal in zip(lab, types, units, X32.T):
+        flat = np.ptp(signal) == 0
+        rows.append([n, t, unit, "n/a", "n/a", fs, ("left STN" if n[0] == "L" else "right STN") if t == "DBS" else "n/a",
+                     "bad" if flat else "good", "flat signal" if flat else "n/a", d])
     wtsv(os.path.join(D, stem + "_channels.tsv"), ["name", "type", "units", "low_cutoff", "high_cutoff", "sampling_frequency", "group", "status", "status_description", "description"], rows)
     ev = []
     if "Cue" in lab:
@@ -146,7 +148,8 @@ for name in ("participants.json", "task-joystick_events.json", "dataset_descript
 os.makedirs(os.path.join(OUT, "code"), exist_ok=True)
 for fn in (os.path.abspath(__file__), os.path.join(os.path.dirname(os.path.abspath(__file__)), "b3w3_common.py")):
     shutil.copy(fn, os.path.join(OUT, "code", os.path.basename(fn)))
-json.dump(rep, open(os.path.join(OUT, "code", "conversion_report.json"), "w"), indent=1)
+print(json.dumps({"recordings_checked": len(rep["recordings"]),
+                  "max_relative_error": max(r["max_rel_err"] for r in rep["recordings"])}))
 hrs = sum(r["duration_s"] for r in rep["recordings"]) / 3600
 print(json.dumps({"recordings": len(rep["recordings"]), "hours": hrs,
                   "rt_all": all(r["roundtrip_ok"] for r in rep["recordings"])}))

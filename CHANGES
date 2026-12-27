@@ -1,3 +1,8 @@
+1.0.10	2026-12-27
+  - Restored the descriptive derivative title and cited Oxford’s archive terms alongside the conflicting Cambium terms.
+  - Documented the converter’s round-trip checks and removed an obsolete report reference.
+  - Flagged the constant light-diode trigger, updated the converter to reproduce flat-channel flags and regenerated NeuralReport.
+
 1.0.9	2026-12-26
   - Added a file layout guide and clarified the names and purpose of the conversion helpers.
 

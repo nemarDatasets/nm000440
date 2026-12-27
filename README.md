@@ -1,4 +1,4 @@
-# Simultaneous STN LFPs and EEGs from Human patients during a finger joystick movement task
+# Simultaneous STN LFPs and EEG during a finger joystick task (Torrecillos et al. 2018) - DERIVATIVE
 
 This BIDS derivative contains simultaneous subthalamic nucleus (STN) local field potentials and scalp EEG from 12 people with Parkinson’s disease. Each person made fast out-and-back movements with a finger joystick toward one of three visual targets. The label `task-joystick` denotes this right-hand reaching task.
 
@@ -14,7 +14,7 @@ Please cite the dataset above and Torrecillos et al. (2018), [Modulation of Beta
 
 ## Licence and attribution
 
-The 2019 archive’s `License.txt` begins “Attribution-NonCommercial-ShareAlike 4.0 International”. The [DataCite record](https://api.datacite.org/dois/10.5287/bodleian:rbR9ARpjB) links to [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt). The existing `License` field and `LICENSE` retain those terms, including attribution, noncommercial use and ShareAlike.
+The 2019 archive’s `License.txt` begins “Attribution-NonCommercial-ShareAlike 4.0 International”. The [DataCite record](https://api.datacite.org/dois/10.5287/bodleian:rbR9ARpjB) links to [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt). The [Oxford University Research Archive](https://ora.ox.ac.uk/objects/uuid:ccbdf24f-42c0-45a3-b42e-eaa97b2c31ac) names the University of Oxford as the copyright holder and lists CC BY-NC-SA under Terms of use. The existing `License` field and `LICENSE` retain those terms, including attribution, noncommercial use and ShareAlike.
 
 Oxford’s Cambium page for the same DOI lists [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), which permits commercial reuse. Both licences require attribution and ShareAlike. The commercial-use terms conflict. Public redistribution of this conversion is on hold pending confirmation from Oxford or the rights holder of the terms for both the original archive and this BIDS derivative.
 
@@ -22,7 +22,7 @@ Oxford’s Cambium page for the same DOI lists [CC BY-SA 4.0](https://creativeco
 
 Each `sub-*/ieeg/` directory contains a BrainVision header (`.vhdr`), sample file (`.eeg`) and marker file (`.vmrk`). The accompanying JSON describes acquisition and the TSV tables list channels, contacts and events. Each participant’s scans table points to the header. The root `task-joystick_events.json` defines the event labels.
 
-The conversion script is `code/b3w12_convert_joystick.py`. Its numerical checks are in removed internal conversion report. The quality report is `derivatives/neuralreport/report.html`.
+The conversion script is `code/b3w12_convert_joystick.py`. When run on the original release, it reads back each BrainVision sample file and compares it with the source array. It prints a summary of the round-trip checks. The signal quality report is `derivatives/neuralreport/report.html`.
 
 ## Recordings and events
 
@@ -30,8 +30,9 @@ The paper reports acquisition with a 32-channel TMSi Porti amplifier at 2048 Hz,
 
 - Each recording includes eight monopolar STN contacts and seven scalp EEG sites. Contact coordinates are unavailable. The electrode tables list the contacts and hemispheres.
 - The archive notes describe 19–23 channels. The actual arrays contain 19–28, including triggers, joystick signals, optional EMG and miscellaneous channels. The 28-channel recording also includes six bipolar STN derivations and one bipolar EEG derivation. Each channels table lists all signals in file order.
+- Ten channels have constant values across their entire recordings. The channel tables flag five EEG channels, four EMG channels and one light-diode trigger (`Trg`) as bad. All samples are retained. The separate `Cue` channel provides the go-cue times.
 - The source labels units as unknown. The BrainVision headers and channel tables use µV for DBS, EEG and EMG, inferred from signal amplitudes and the amplifier. Confirm scaling before absolute-amplitude analyses. Trigger and miscellaneous channels use `n/a` and retain their numerical scale.
-- The events tables contain 600 `go_cue` events (50 rising edges of Cue per recording) and 11 `recording_start` events from Mark. One recording lacks Mark. The BrainVision segment markers carry no recording timestamps.
+- The events tables contain 600 `go_cue` events (50 rising edges of `Cue` per recording) and 11 `recording_start` events from Mark. One recording lacks Mark. The BrainVision segment markers carry no recording timestamps.
 
 ## Ethics
 
