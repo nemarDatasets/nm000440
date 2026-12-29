@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-27T00:35:21+00:00",
   "dataset_id": "nm000440",
-  "dataset_title": "Simultaneous STN LFPs and EEG during a finger joystick task (Torrecillos et al. 2018) - DERIVATIVE",
+  "dataset_title": "Simultaneous STN LFPs and EEGs from Human patients during a finger joystick movement task",
   "modality": "ieeg",
   "wrapper_class": "NemarBidsIeeg",
   "tier": "light",

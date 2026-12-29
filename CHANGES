@@ -1,3 +1,7 @@
+1.0.12	2026-12-29
+  - README: licence section corrected; it follows the DataCite and Oxford archive records.
+  - derivatives/neuralreport/: README says what the report holds; current title used.
+
 1.0.11	2026-12-29
   - Removed stale on-hold redistribution sentence in README.md; clarified that this BIDS conversion is distributed under CC-BY-NC-SA-4.0 matching the official Oxford University Research Archive (ORA / DataCite 10.5287/bodleian:rbR9ARpjB) record.
 
