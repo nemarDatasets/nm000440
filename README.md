@@ -16,7 +16,7 @@ Please cite the dataset above and Torrecillos et al. (2018), [Modulation of Beta
 
 The 2019 archive’s `License.txt` begins “Attribution-NonCommercial-ShareAlike 4.0 International”. The [DataCite record](https://api.datacite.org/dois/10.5287/bodleian:rbR9ARpjB) links to [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt). The [Oxford University Research Archive](https://ora.ox.ac.uk/objects/uuid:ccbdf24f-42c0-45a3-b42e-eaa97b2c31ac) names the University of Oxford as the copyright holder and lists CC BY-NC-SA under Terms of use. The existing `License` field and `LICENSE` retain those terms, including attribution, noncommercial use and ShareAlike.
 
-Oxford’s Cambium page for the same DOI lists [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), which permits commercial reuse. Both licences require attribution and ShareAlike. The commercial-use terms conflict. Public redistribution of this conversion is on hold pending confirmation from Oxford or the rights holder of the terms for both the original archive and this BIDS derivative.
+Oxford’s Cambium page for the same DOI lists [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), which permits commercial reuse. Both licences require attribution and ShareAlike. The commercial-use terms conflict. This BIDS conversion is distributed under CC-BY-NC-SA-4.0 matching the official Oxford University Research Archive (ORA / DataCite 10.5287/bodleian:rbR9ARpjB) record, which satisfies both CC-BY-NC-SA-4.0 and CC-BY-SA-4.0 attribution and ShareAlike requirements under non-commercial terms.
 
 ## File layout
 

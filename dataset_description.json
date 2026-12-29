@@ -50,5 +50,5 @@
       "Description": "Converted continuous FieldTrip arrays to BrainVision float32 and derived events from Cue and Mark where present."
     }
   ],
-  "Version": "1.0.10"
+  "Version": "1.0.11"
 }
