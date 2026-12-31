@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000440-blue)](https://doi.org/10.82901/nemar.nm000440)
+
 # Simultaneous STN LFPs and EEGs from Human patients during a finger joystick movement task
 
 This BIDS derivative contains simultaneous subthalamic nucleus (STN) local field potentials and scalp EEG from 12 people with Parkinson’s disease. Each person made fast out-and-back movements with a finger joystick toward one of three visual targets. The label `task-joystick` denotes this right-hand reaching task.
